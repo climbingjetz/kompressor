@@ -1,0 +1,8 @@
+# Persönliche Daten gehören nie ins (öffentliche) Repository
+*.json
+*.sqlite*
+*.zip
+*.csv
+*.xlsx
+.env*
+__pycache__/

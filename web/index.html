@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kompressor-Logbuch</title>
+<meta name="theme-color" content="#0e3a5c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kompressor">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M9 2h6v2h-1v1.1A6 6 0 0 1 18 11v9a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-9a6 6 0 0 1 4-5.9V4H9V2Zm3 5a4 4 0 0 0-4 4v1h8v-1a4 4 0 0 0-4-4Z"/></svg>
+    <span id="brand-name">Kompressor-Logbuch</span>
+  </div>
+  <a id="cloud-chip" class="cloud never" href="#/backup" aria-label="Cloud & Backup"><span>☁</span></a>
+  <div class="hours" title="Aktueller Betriebsstundenstand"><span id="top-hours">–</span> h</div>
+</header>
+
+<main id="view"></main>
+
+<nav class="tabs">
+  <a href="#/" data-tab="home"><svg viewBox="0 0 24 24"><path d="M11 2h2v3h3v2h-3v2.1a6 6 0 0 1 4 5.9v6a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1v-6a6 6 0 0 1 4-5.9V7H8V5h3z"/></svg><span>Füllen</span></a>
+  <a href="#/wartung" data-tab="maint"><svg viewBox="0 0 24 24"><path d="M22 19.6 13.3 11A5.5 5.5 0 0 0 6.5 3.6l3.6 3.6-2.8 2.8-3.7-3.6a5.5 5.5 0 0 0 7.4 6.8l8.6 8.7z"/></svg><span>Wartung</span></a>
+  <a href="#/logbuch" data-tab="log"><svg viewBox="0 0 24 24"><path d="M5 3h12a2 2 0 0 1 2 2v16l-4-2-4 2-4-2-4 2V5a2 2 0 0 1 2-2Zm2 4v2h8V7Zm0 4v2h8v-2Z"/></svg><span>Logbuch</span></a>
+  <a href="#/auswertung" data-tab="report"><svg viewBox="0 0 24 24"><path d="M4 20V10h3v10zm6.5 0V4h3v16zM17 20v-7h3v7z"/></svg><span>Auswertung</span></a>
+  <a href="#/einstellungen" data-tab="settings"><svg viewBox="0 0 24 24"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3h-4l-.3 2.9a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1L11 21h4l.3-2.9a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.5ZM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z"/></svg><span>Setup</span></a>
+</nav>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg"></dialog>
+<dialog id="dlg2" class="ask"></dialog>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
